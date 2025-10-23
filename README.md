@@ -1,1 +1,3 @@
 # E-commerce Returns Management
+
+A reverse logistics platform for e-commerce return processing. Customers initiate returns by providing order IDs, product IDs, and return reasons. The contract tracks three parallel workflows: authorization (pending/authorized/rejected), refund processing (not-initiated/processing/completed), and inventory reintegration (not-received/received/restocked). Refund records capture amount, payment method, and completion status separately from the main return record. Status validation ensures refunds only process for authorized returns. The multi-stage tracking provides transparency across the entire reverse logistics pipeline, from customer request through financial settlement and inventory restoration.
